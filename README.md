@@ -31,7 +31,7 @@
 | `README.md` | 本文件 |
 
 ### 关于作者
-- **作者**：芝士优化（@芝士优化，吴俊 / Jun Wu）
+- **作者**：芝士优化（@芝士优化，Jun Wu）
 - **公司**：YAOLUMEN TECHNOLOGIES LTD（英国注册公司 · UK Registered）
 - **定位**：AI 驱动的一人公司 · 帮助微出海个体用 AI 跑通内容产能
 - **小红书**：[@芝士优化](https://www.xiaohongshu.com/user/profile/68370ee9000000001b02299e) — 本 Skill 已在小红书发布，搜索同名即可找到专辑
@@ -73,7 +73,7 @@
 | `README.md` | This file |
 
 ### About the Author
-- **Author**: 芝士优化（@芝士优化, Jun Wu / 吴俊）
+- **Author**: 芝士优化（@芝士优化, Jun Wu）
 - **Company**: YAOLUMEN TECHNOLOGIES LTD (UK Registered)
 - **Positioning**: AI-driven one-person company · helping micro-overseas solo founders scale content production with AI
 - **Xiaohongshu**: [@芝士优化](https://www.xiaohongshu.com/user/profile/68370ee9000000001b02299e) — published on Xiaohongshu; search the same name for the album
